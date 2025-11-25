@@ -1,0 +1,337 @@
+html,body, * {
+    padding: 0;
+    margin: 0;
+    font-family: "Trirong", serif;
+
+    
+}
+/* Navbar */
+
+nav{
+  font-family: "Trirong", serif;
+}
+li .nav-link a{
+  color: #fff9d0;
+}
+
+/* hero ignition */
+.hero img {
+    width: 100%;
+    display: flex;
+
+}
+
+
+/* Best features */
+.features{
+  display: block;
+    background-color: #F0EFEF;
+    padding: 10px;;
+
+}
+.features-text {
+    max-width: 400px;
+}
+.features-text h3 {
+    font-size: 1.5rem;
+    color: #5AB2FF;
+}
+.features-text h1 {
+    font-size: 2rem;
+    color: black;
+    font-weight: bold;
+    margin: 10px 0px;
+}
+
+.features-text p {
+    font-size: 1rem;
+    color: black;
+
+}
+/*flip card*/
+.card-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.flip-card {
+  background-color: transparent;
+  width: 200px;
+  height: 150px;
+  perspective: 1000px; 
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d; 
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden; 
+  border-radius: 10px;
+  padding: 1px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.flip-card-front {
+  background-color: #cce7ff;
+}
+
+.flip-card-back {
+  background-color: #008cba;
+  color: #fff;
+  transform: rotateY(180deg);
+}
+@media (max-width: 600px) {
+.flip-card{
+  width: 150px;
+  height: 150px;
+}
+.flip-card img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 15px;
+}
+
+.flip-card h3 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.flip-card p {
+  font-size: 0.9em;
+  text-align: center;
+}
+}
+
+  /* Destination Here */
+  .destination-section {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-color: #FFF9D0;
+    padding-bottom: 32px;
+    
+  }
+  
+  .subtitle {
+    font-size: 1.5rem;
+    color: #5AB2FF; 
+    margin-bottom: 5px;
+  }
+  
+  .main-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333; 
+    margin-bottom: 20px;
+  }
+  
+  .destination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+  }
+  
+  .destination-card {
+    position: relative;
+    width: 150px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 75px 75px 0 0;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    margin-left: -50px; 
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+  }
+  
+  .destination-card p {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.4); 
+    padding: 5px 0;
+  }
+  /* Hover Effect */
+  .destination-card:hover {
+    transform: scale(1.1); /* Zoom-in effect */
+    z-index: 10; /* Bring card to the front */
+  }
+
+/* Why Choose USe */
+  .why-choose-us {
+    background-color: #F0EFEF;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    
+}
+.carousel{
+  width: 30%;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-content {
+    padding: 20px;
+    color: #333;
+    width: 500px;
+}
+
+.text-content h2 {
+    font-size: 24px;
+    color: #5AB2FF;
+    margin-bottom: 10px;
+}
+
+.text-content h3 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.text-content p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.text-content p:nth-of-type(2) {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/*Contact Us*/
+.contact{
+  background-color: #cce7ff;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 15px;
+}
+.contact h2{
+  color: #5AB2FF;
+  padding-top: 10px;
+  font-size: 24px;
+}
+
+.contact-container{
+  display: flex;
+  padding: 10px 30px;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+
+}
+.card{
+  display: flex;
+  width: 230px;
+  height: 230px;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-body{
+  width: 200px;
+  height: 160px;
+  justify-content: center;
+  align-items: center;
+}
+.card-title{
+  margin-top: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.card-text{
+  font-size: 14px;
+  justify-content: center;
+  align-items: center;
+}
+
+/*footerr*/
+
+footer{
+  background-color: #FFF9D0;
+  box-shadow: -10px -3px 20px rgba(0, 0, 0, 0.799);
+}
+.footerContainer{
+  padding-top: 20px;
+  padding-bottom: 80px;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100px;
+}
+.socialIcons {
+  display: flex;
+  justify-content: center;
+}
+.socialIcons a{
+  text-decoration: none;
+  padding: 10px;
+  background-color: white;
+  margin: 10px;
+  border-radius: 50%;
+}
+.socialIcons a i{
+  font-size: 2em;
+  color: #5AB2FF;
+  opacity: 0.9;
+}
+.socialIcons a:hover{
+  background-color: #FFF9D0;
+  transition: 0.5s;
+}
+.socialIcons a:hover i{
+  color: #5AB2FF;
+  transition: 0.5s;
+}
+.footer-bottom{
+  background-color: #FFF9D0;
+  padding: 5px;
+  text-align: center;
+}
+.footer-bottom p{
+  color: #333;
+}
+.designer{
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin: 0px 5px;
+}
